@@ -1,0 +1,1 @@
+{ "name": "riverside", "version": "1.0.0", "description": "Poker hand evaluator and Monte Carlo equity calculator for Texas hold'em.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8816" }, "license": "MIT" }

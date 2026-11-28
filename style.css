@@ -1,0 +1,11 @@
+:root{--bg:#efe6d8;--panel:#fbf6ec;--ink:#2e2118;--mut:#8b7967;--line:#dccfba;--ac:#a8742a;--felt:#2c5a45;--red:#b8362c}
+[data-theme=dark]{--bg:#1c1511;--panel:#2a2019;--ink:#f2e8d8;--mut:#a8977f;--line:#42352a;--ac:#d9a655;--felt:#1d3d2e;--red:#ff7a6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 'Nunito Sans',sans-serif}
+header{max-width:920px;margin:auto;padding:20px 24px;display:flex;justify-content:space-between;align-items:center}h1{margin:0;font:800 32px 'Playfair Display',serif}h1 i{color:var(--ac);font-weight:600}
+button,select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}#theme{width:38px;height:38px;padding:0}
+main{max-width:920px;margin:auto;padding:0 24px 30px;display:grid;grid-template-columns:1.2fr 1fr;gap:18px}.table,.side{border-radius:16px;padding:20px}.table{background:var(--felt);color:#f2ecdc;min-height:420px}.side{background:var(--panel);border:1px solid var(--line)}
+h2{margin:0 0 10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.75;font-weight:800}.side h2:not(:first-child){margin-top:20px}.row{display:flex;gap:8px;margin-bottom:22px;min-height:96px}
+.card{width:64px;height:92px;border-radius:8px;background:#fffdf7;color:#222;display:grid;place-items:center;font:800 26px 'Playfair Display',serif;border:1px solid #0002;box-shadow:0 4px 10px -4px #0006;line-height:1;text-align:center}.card.r{color:var(--red)}.card small{display:block;font-size:22px;margin-top:2px}.card.empty{background:#ffffff14;border:1px dashed #ffffff55;box-shadow:none}
+.made{font:600 26px 'Playfair Display',serif;color:#f3d89a}.bar{display:flex;align-items:center;gap:10px;margin:8px 0}.bar span:first-child{width:50px;font-size:13px;color:var(--mut)}.bar i{flex:1;height:14px;background:var(--line);border-radius:7px;overflow:hidden;display:block}.bar em{display:block;height:100%;background:var(--ac)}.bar b{width:50px;text-align:right}
+#pick{display:grid;grid-template-columns:repeat(13,1fr);gap:3px}#pick button{padding:5px 0;font-size:12px;border-radius:5px}#pick button.r{color:var(--red)}#pick button.used{background:var(--ac);color:#fff;border-color:var(--ac)}#pick button.dis{opacity:.3}#clear{margin-top:14px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
